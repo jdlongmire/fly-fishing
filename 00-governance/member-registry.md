@@ -7,9 +7,9 @@ owning repository.
 | Repository | ID | Visibility | Class | Role and routing |
 | --- | --- | --- | --- | --- |
 | jdlongmire/fly-fishing | 1304375407 | Public | Head | Federated head and field journal: flies, tips, locations, gear, seasons, catch log. Text only, no images. |
-| jdlongmire/soho-watauga | 1495835798 | Public | Member | South Holston and Watauga wade-access guide. Owns the one source of truth for access data, data/access-points.json (19 points). All derived surfaces synchronized in the same work as any data change. |
+| jdlongmire/soho-watauga | 1495835798 | Public | Member | South Holston and Watauga wade-access guide. Owns the one source of truth for access data, data/access-points.json (19 points). All derived surfaces synchronized in the same work as any data change. Remains canonical access-data and guide application until migration equivalence is proven; rivers/south-holston and rivers/watauga point here and copy no data. |
 | jdlongmire/flyfishing-journal | 1304430881 | Private | Member | Image-bearing journal mirror. JD's own photos are filed here only; pattern pages mirror the head's text plus photos. |
-| jdlongmire/caney-fork | 1512485916 | Public | Member | Caney Fork and Center Hill Dam guide: access, generation, rigs, safety, seasonal notes. Public facts only; no personal trip, lodging, or contact details. |
+| jdlongmire/caney-fork | 1512485916 | Public | Archived pointer | Folded into rivers/caney-fork in this head on 2026-12-26, content verified file for file with no loss, then archived. Canonical home is rivers/caney-fork; no new work lands in the archived repository. |
 
 ## Standing rules
 
