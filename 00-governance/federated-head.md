@@ -61,6 +61,15 @@ source file.
   jdlongmire/flyfishing-journal (private) only. A pattern page is
   filed in both this head (text) and the private journal (text plus
   photos) in the same work.
+- River areas consolidate under rivers/ in this head (JD,
+  2026-12-26): south-holston, watauga, caney-fork, duck-river,
+  elk-river. A separate member repository is kept only where a
+  separate application or data lifecycle earns it.
+  jdlongmire/caney-fork folded into rivers/caney-fork before
+  content accumulated and is archived as a pointer, verified no
+  loss. jdlongmire/soho-watauga remains the canonical
+  access-data and guide application until migration equivalence
+  is proven; the river folders point at its data and copy none.
 - New fly fishing repositories register here first: one row in
   member-registry.md with repository ID, visibility, role, and
   routing, before work starts landing in them.
