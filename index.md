@@ -34,6 +34,7 @@ A personal, growing field journal for fly fishing — the flies that work, the w
 | [gear/](gear/) | Rods, reels, lines, leaders, waders — what I use and why |
 | [seasons/](seasons/) | Seasonal timing, hatch charts, what's working when |
 | [catch-log/](catch-log/) | Dated trip entries — conditions, what worked, what didn't |
+| [00-governance/](00-governance/federated-head.md) | Federated head record and member registry for the fly fishing line |
 
 ## How to add an entry
 
