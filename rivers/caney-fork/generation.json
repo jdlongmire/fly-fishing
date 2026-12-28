@@ -1,0 +1,331 @@
+{
+ "generated_utc": "2026-12-28T11:48+00:00",
+ "dam": "Center Hill Dam",
+ "source": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
+ "source_name": "United States Army Corps of Engineers Nashville District preschedule",
+ "timezone": "Central",
+ "buffer_hours": 3,
+ "buffer_note": "Strip marks 3 hours after generation stops as settling, a dam-reach allowance. Drain-down downstream runs longer: published timing puts safe wading at Lancaster at least 3 hours after shutoff, Happy Hollow 6 to 7 hours, Betty's Island 8 or more after a long run. Pulse arrival after a unit starts: Lancaster about 45 minutes, Happy Hollow about 1.5 hours, Betty's Island just short of 3 hours, Stonewall Bridge about 6 hours.",
+ "rules": {
+  "daylight_central": [
+   7,
+   18
+  ],
+  "good_window_hours": 4,
+  "mw_to_units": "0 MW off; 45 to 55 MW one unit; above that two or more units"
+ },
+ "days": [
+  {
+   "date": "2026-12-28",
+   "hours": [
+    {
+     "hour": 0,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 4,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 5,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 6,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 7,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 8,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 9,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 10,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 11,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 16,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 17,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 18,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 19,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 20,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 21,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 22,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     11,
+     15
+    ]
+   ],
+   "verdict": "good"
+  },
+  {
+   "date": "2026-12-29",
+   "hours": [
+    {
+     "hour": 0,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 5,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 6,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 7,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 8,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 9,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 10,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 11,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 12,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 13,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 18,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 19,
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
+    },
+    {
+     "hour": 20,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 21,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 22,
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
+    },
+    {
+     "hour": 23,
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     13,
+     17
+    ]
+   ],
+   "verdict": "good"
+  }
+ ]
+}
