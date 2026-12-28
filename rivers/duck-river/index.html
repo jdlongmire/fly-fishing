@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duck River Wade Guide: Below Normandy Dam</title>
+<meta name="description" content="Wade-fishing access guide for the Duck River tailwater below Normandy Dam, Tennessee: release schedule first, access map, regulations, stocking, rigs, and seasonal flies.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{--ink:#17251f;--muted:#43554d;--paper:#f3f1e9;--card:#fff;--line:#c3d2c9;--river:#0d6e5f;--deep:#084c41;--accent:#a44d16;--warn-bg:#fbe9d9;--warn-line:#d97c2b;--warn-ink:#5f2d05;--danger:#a31d1d;--shadow:0 1px 3px rgba(16,36,28,.14),0 6px 18px rgba(16,36,28,.08);--radius:14px;--serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--river)}h1,h2,h3{font-family:var(--serif);line-height:1.15}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#084c41 0%,#0d6e5f 58%,#a44d16 135%);color:#fff;padding:56px 0 44px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:13px;opacity:.8;margin:0}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:8px 0 12px}.hero h1 span{font-weight:400;opacity:.9}
+.lede{max-width:680px;font-size:18px;opacity:.92}.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats div{border-left:3px solid rgba(255,255,255,.5);padding-left:12px}.stats b{display:block;font-size:26px}.stats span{font-size:13px;opacity:.85}
+.layout{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-top:24px}.sidenav{position:sticky;top:16px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.sidenav h2{font-size:15px;margin:0 0 8px}.sidenav a{display:block;padding:5px 0;text-decoration:none}.sidenav-toggle{display:none}
+.warning{background:var(--warn-bg);border:1.5px solid var(--warn-line);color:var(--warn-ink);padding:14px 18px;margin:0 0 18px;border-radius:var(--radius)}
+.warning strong{color:var(--danger)}section{margin-bottom:28px}
+.card{background:var(--card);padding:22px 24px;border-radius:var(--radius);box-shadow:var(--shadow);border-top:5px solid var(--river)}
+.card h2{margin-top:0}.sub{color:var(--muted);margin-top:2px}.callout{background:#f3f7f9;padding:10px 14px;border-radius:6px;font-size:15px}
+.mapgrid{display:grid;grid-template-columns:1fr 360px;gap:16px}#map{height:560px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+aside{background:var(--card);border-radius:var(--radius);padding:14px;max-height:560px;overflow:auto;box-shadow:var(--shadow);border:1px solid var(--line)}
+.legend{font-size:13px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid #eee}
+#list{list-style:none;padding:0;margin:8px 0 0}#list li{padding:9px 6px;border-bottom:1px solid #f0ece4;border-radius:6px}
+#list li.pinned{cursor:pointer}#list li.pinned:hover{background:#f3f7f9}#list b{display:block;font-size:14px}#list small{color:var(--muted)}
+.coords{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--river);color:#fff;font-size:12px;font-weight:700;margin-right:7px;vertical-align:-4px}
+.num.unpinned{background:#fff;color:var(--danger);border:2px solid var(--danger)}
+.pin{width:28px;height:28px;border-radius:50%;background:var(--river);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cards>div{background:var(--card);padding:18px 22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;margin:4px 6px 4px 0}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.sources{font-size:14px;color:var(--muted)}footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
+.gen-top{margin-top:24px;border-top:5px solid var(--accent)}
+.gen-verdict{font-size:20px;font-weight:700}.gen-verdict.good{color:var(--river)}.gen-verdict.no{color:var(--danger)}.gen-verdict.short,.gen-verdict.partial{color:var(--warn-line)}
+.hourstrip{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;margin:10px 0 4px}
+.hourstrip div{height:34px;border-radius:4px;font-size:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.hourstrip .wade{background:#2e8b6e}.hourstrip .gen{background:var(--danger)}.hourstrip .settling{background:#d97c2b}.hourstrip .unknown{background:#9aa5a0}
+.hourlabels{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;font-size:9px;color:var(--muted);text-align:center}
+.gen-meta{display:flex;gap:24px;flex-wrap:wrap;margin:10px 0}.gen-meta b{display:block;font-size:20px}.gen-meta span{font-size:12px;color:var(--muted)}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.sidenav{position:static}.mapgrid,.cards{grid-template-columns:1fr}#map{height:420px}aside{max-height:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<p class="eyebrow">Middle Tennessee seasonal trout tailwater</p>
+<h1>Duck River below Normandy Dam<br><span>Wade Access Guide</span></h1>
+<p class="lede">A small, easily waded stocked-rainbow tailwater from November through June. The release schedule is the first data point, every time, before safety, map, or access.</p>
+<div class="stats">
+<div><b>5</b><span>access points, downstream order</span></div>
+<div><b>4</b><span>pinned; Cortner Mill unpinned, private</span></div>
+<div><b>9 mi</b><span>stocked trout water to Three Forks Bridge</span></div>
+<div><b>200 cfs or less</b><span>ideal wading release</span></div>
+</div></div></header>
+
+<main class="wrap">
+<section id="generation" class="card gen-top" aria-label="Generation and release schedule and wading outlook">
+<h2>Generation and release schedule: Normandy Dam</h2>
+<p class="sub">Tennessee Valley Authority (TVA) schedule, pulled live when the page loads. Central time. Normandy is a non-power flood-control dam, so TVA publishes no hourly generation unit schedule; the generation-releases feed returns empty and the release is a steady minimum flow that changes with flood operations. This section reads that feed anyway, plus observed discharge, predicted outflow, and TVA notices, so a change shows here first. Schedules change without notice; never rely on a schedule for safety.</p>
+<div id="gen-live"><p>Loading the TVA schedule.</p></div>
+<details>
+<summary>Release pattern and wading bands</summary>
+<ul>
+<li><b>Phone:</b> TVA line 1-800-238-2264. Ask for Normandy Dam discharge.</li>
+<li><b>Non-power dam:</b> no turbines, no generation pulses. A steady minimum release in normal operation, about 80 cubic feet per second (cfs) observed in late December 2026, with a TVA notice of approximately 85 cfs until further notice.</li>
+<li><b>Ideal wading:</b> release of 200 cfs or less. Most of the river wades easily at low flow.</li>
+<li><b>Caution band:</b> 201 to 399 cfs. Deeper, faster, fewer crossings; know the exit bank.</li>
+<li><b>No wading:</b> 400 cfs or higher. Dement Bridge and Three Forks Bridge access can close at that level, gates included.</li>
+<li><b>Buffer used above:</b> no wading during a high release or for 4 hours after it drops back to wadeable flow. That is a guide allowance, not an agency rule; downstream water stays high longer.</li>
+<li><b>Flood operations:</b> after heavy rain TVA can raise the release hard and fast for flood control. The forecast average outflow and the TVA notice are the early warning; check the evening before and the morning of.</li>
+</ul>
+<p><a class="btn" href="https://www.tva.com/environment/lake-levels/normandy">TVA Normandy lake levels and releases</a>
+<a class="btn ghost" href="generation.json">Schedule data JSON</a></p>
+</details>
+</section>
+</main>
+
+<main class="wrap"><div class="layout">
+<nav class="sidenav" aria-label="Guide sections">
+<h2>Guide sections</h2>
+<a href="#generation">Generation and release schedule</a>
+<a href="#safety">Safety</a>
+<a href="#map-section">Access map</a>
+<a href="#access">Access points</a>
+<a href="#float">Float sections</a>
+<a href="#rules">Regulations and stocking</a>
+<a href="#rigs">Rigs</a>
+<a href="#seasons">Seasonal flies</a>
+<a href="#gauge">Gauge</a>
+<a href="#downloads">Downloads</a>
+<a href="#sources">Sources</a>
+</nav>
+<div class="content">
+
+<section class="warning" id="safety" aria-label="Safety">
+<strong>Check the release before you wade, and leave the streambed if the water rises.</strong>
+Normandy does not pulse for power, but flood releases can raise the river fast and without much warning, and tributaries add water below the dam. Wade at a release of 200 cubic feet per second (cfs) or less where possible, use great caution above that, and do not wade at 400 cfs or higher, when Dement Bridge and Three Forks Bridge access can close. After a high release drops, allow 4 hours before wading. The low-head dam at Cortner Mill is a drowning hazard with a strainer on record nearby: never approach it, never paddle over it, portage well clear. In Tennessee, wading on private bank or bottom is trespassing; floating through is legal. Wade from public access points and do not cross private land.
+</section>
+
+<section id="map-section">
+<h2>Access map</h2>
+<p class="sub">Numbers run downstream from the dam. Data: <a href="access-points.json">access-points.json</a>, the single source of truth for this guide.</p>
+<div class="mapgrid">
+<div id="map" aria-label="Map of Duck River access points"></div>
+<aside>
+<div class="legend">Solid number: pinned access, tap the row to jump to the pin. Hollow red number: listed but unpinned, private or unverified, no map pin.</div>
+<ol id="list"><li>Loading access points.</li></ol>
+</aside>
+</div>
+</section>
+
+<section id="access" class="card">
+<h2>Access points</h2>
+<p class="sub">Downstream order. River Mile counts upstream from the Tennessee River; Normandy Dam is at about River Mile 249.2, so Dam Mile is approximately 249.2 minus River Mile. Four stocking release points sit along this reach: the dam access, Normandy Bridge, Dement Bridge, and Three Forks Bridge.</p>
+<div id="access-cards">Loading.</div>
+<p class="callout"><b>Private land.</b> Cortner Mill is private and conditional. Most bank between access points is private. Wade from public access points; do not park on gravel bars or drive across fields.</p>
+<p class="callout"><b>Accessibility.</b> Normandy is one of the few Tennessee tailwaters with Americans with Disabilities Act (ADA) compliant ramps and access, per the Tennessee Wildlife Resources Agency (TWRA) forecast; accessible parking is marked in agency records at the dam access and Dement Bridge.</p>
+</section>
+
+<section id="float" class="card">
+<h2>Float sections</h2>
+<p>Wading carries this river at low flow. A canoe or kayak float works the same water, with a shuttle arranged and the Cortner Mill portage planned.</p>
+<div class="cards">
+<div><h3>Normandy Dam to Normandy Bridge</h3><p>About 1.9 river miles. The short float TWRA names as good water, past the hatchery trail bank. Easy half day fished slowly.</p></div>
+<div><h3>Dam access to Three Forks Bridge</h3><p>About 8.9 river miles, the full stocked reach. Portage the Cortner Mill low-head dam well clear of the strainer. Dement Bridge, about halfway, splits it into two shorter floats of roughly 4.5 and 4.3 miles.</p></div>
+</div>
+<p>Do not float on a flood release. Below Three Forks Bridge the float continues toward Shelbyville as smallmouth and rock bass water, outside the trout reach.</p>
+</section>
+
+<section id="rules" class="card">
+<h2>Regulations and stocking</h2>
+<p class="sub">Tennessee Wildlife Resources Agency (TWRA), checked 2026-12-28 against TWRA pages and the stocking record on file</p>
+<ul>
+<li><b>Seasonal fishery:</b> rainbow trout only, stocked November through June, from Normandy Dam downstream to Three Forks Bridge. Summer water warms above 70 degrees Fahrenheit, past trout survival; July through October this is warmwater bass and catfish water, not trout water.</li>
+<li><b>Regulations:</b> statewide trout regulations, no special tailwater rule. Seven trout per day, no size restriction, no bait restriction in the TWRA forecast summary.</li>
+<li><b>Stocking months in the schedule table:</b> January, February, March, April, November, December, within the November through June season. Fish run 10 to 14 inches, raised at the Normandy Fish Hatchery below the dam. Several hundred trout are stocked per release in the TWRA forecast wording; TWRA publishes dates, not counts per water.</li>
+<li><b>Recent stockings on record:</b> rainbow trout on 2026-11-12, 2026-11-25, and 2026-12-23 in the TWRA report updated 2026-12-23.</li>
+<li><b>License:</b> Tennessee fishing license plus trout license. Confirm current rules on the TWRA trout page before keeping fish.</li>
+<li><b>Sampling:</b> TWRA biologist sampling report 2025: stocking numbers similar to previous years, good angler reports, good catches of 10-inch-plus rainbows in season.</li>
+</ul>
+<p><a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">TWRA trout stocking</a> &middot; <a href="https://www.tn.gov/twra/fishing/where-to-fish/middle-tennessee-r2/duck-river.html">TWRA Duck River page</a></p>
+</section>
+
+<section id="rigs" class="card">
+<h2>Rigs</h2>
+<p class="sub">Two-fly nymph rig, established pattern from the other river guides, sized to this water</p>
+<ul>
+<li>Indicator or bounce rig, leader 9 to 12 feet, tippet 5X to 7X for midge work. Rod 4-weight to 5-weight is enough; 6-weight for wind or streamers.</li>
+<li>Top fly: egg pattern, size 16, especially early in the day and after a fresh stocking.</li>
+<li>Point fly: size 16, Red Butt when caddis are active, Cheatin Mama for midges.</li>
+<li>Also in the box: Pheasant Tail 14 to 18, Hare Ear 14 to 18, Zebra Midge 18 to 22, scud 16 to 18, bead-head hellgrammite nymph for pocket water.</li>
+<li>Pools and low light: olive or natural Woolly Bugger 8 to 10 stripped slow. TWRA names the Woolly Bugger as the common fly thread on this water.</li>
+</ul>
+</section>
+
+<section id="seasons" class="card">
+<h2>Seasonal flies</h2>
+<p>Stocked rainbows in a small tailwater: nymphs and the egg carry the season, midges fish all winter, and light hatches reward a dry when they show. No dependable published hatch calendar exists for this reach; this table is a starting point for on-water correction.</p>
+<table>
+<tr><th>Season</th><th>What is happening</th><th>Flies</th></tr>
+<tr><td>Early season, Nov to Dec</td><td>Fresh stockings, egg and attractor response, midges starting</td><td>Egg 14-16, Woolly Bugger 8-10, Pheasant Tail 16-18, Zebra Midge 18-20</td></tr>
+<tr><td>Winter, Jan to Feb</td><td>Midges, small nymphs, slower pools on mild afternoons</td><td>Zebra Midge 18-22, Griffith Gnat 20, scud 16-18, egg 16</td></tr>
+<tr><td>Spring, Mar to Apr</td><td>Blue-winged olives on gray days, little black caddis, first mayflies</td><td>Parachute blue-winged olive 18-20, soft hackle 16-18, Elk Hair Caddis 16, Pheasant Tail 16</td></tr>
+<tr><td>Late spring, May to Jun</td><td>Last stocked fish, warming water, terrestrials starting, fish early</td><td>Attractor dries 12-16, foam beetle 14, ant 16, dry-dropper with scud</td></tr>
+<tr><td>Summer to fall, Jul to Oct</td><td>Trout season over; warmwater river</td><td>Smallmouth water: poppers, crayfish, Woolly Bugger 6-8. Trout return with November stocking.</td></tr>
+</table>
+</section>
+
+<section id="gauge" class="card">
+<h2>Gauge</h2>
+<p class="sub">United States Geological Survey (USGS) 03598000, Duck River near Shelbyville</p>
+<p>The serving gauge, with hard limits: it sits at about River Mile 216.2, roughly 33 river miles below Normandy Dam and about 24 miles below Three Forks Bridge, the end of the trout water. It reads dam release plus every tributary between, including Flat Creek and Sugar Creek, and reads it many hours late. Drainage area 481 square miles. A reading near 200 to 230 cfs there in late December 2026 matched low, wadeable water in the trout reach, but that is a reference, not a threshold, and no published wading threshold exists for this station. TVA release first, gauge second: the release at the dam is the number that decides wading, and the gauge only confirms what the whole basin is doing.</p>
+</section>
+
+<section id="downloads" class="card">
+<h2>Downloads</h2>
+<p>Pinned access points only. Cortner Mill is excluded until public status and coordinate are verified.</p>
+<p>
+<a class="btn" href="duck-river-access.kml" download>Access points KML</a>
+<a class="btn" href="duck-river-access.gpx" download>Access points GPX</a>
+<a class="btn ghost" href="access-points.json">Access data JSON</a>
+<a class="btn ghost" href="generation.json">Schedule data JSON</a>
+</p>
+</section>
+
+<section id="sources" class="sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">TWRA trout stocking</a>: Normandy Dam, Duck River, rainbow, November through June, statewide regulations.</li>
+<li><a href="https://www.tn.gov/twra/fishing/where-to-fish/middle-tennessee-r2/duck-river.html">TWRA Duck River page</a>: stocked reach, creel, float water, private-land trespass rule.</li>
+<li>TWRA Trout Fishing Forecasts, Normandy Tailwater: access, hatchery trail, Cortner Mill private status, renovated Dement and Three Forks access, ADA compliant ramps, 2025 sampling.</li>
+<li><a href="https://ontheflysouth.com/tailwater-trout-on-the-duck/">On The Fly South, tailwater trout on the Duck</a>: 9 miles of trout water, access order, ideal wading at 200 cfs or less, 400 cfs closures, Cortner Mill low-head dam.</li>
+<li>Duck River access table on record (river miles, owners, distances): dam 249.2, tailwater access 248.7, Normandy Bridge 246.8, Cortner Mill 246.0, Dement Bridge 244.1, Three Forks Bridge 239.8.</li>
+<li>Access coordinates from TWRA boating and fishing access records as reproduced by agency-derived listings, cross-checked across sources; Normandy Bridge pin is the bridge crossing.</li>
+<li>TVA RestApi feeds for Normandy (NRMT1): generation-releases, observed-data-48-hours, predicted-data, lake-messages, read live 2026-12-28.</li>
+<li>USGS station record 03598000: River Mile 216.2, drainage area 481 square miles, below Sims Bridge west of Shelbyville.</li>
+</ul>
+<p><b>Unverified:</b> Cortner Mill public status on any given day and its coordinate; Normandy Bridge parking pin and capacity; Dement Bridge parking count conflict across agency records; exact stocking quantities and 2027 dates; release travel time to Dement and Three Forks; gauge wading threshold; whether the hatchery trail is open every day.</p>
+</section>
+
+</div></div></main>
+<footer><div class="wrap">Duck River Wade Guide v0.1, 2026-12-28. Public facts only. Human-Curated, AI-Enabled.</div></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  var map=L.map("map",{scrollWheelZoom:false}).setView([35.466,-86.285],12);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
+  fetch("access-points.json").then(function(r){return r.json();}).then(function(data){
+    var list=document.getElementById("list"); list.innerHTML="";
+    var cards=document.getElementById("access-cards"); cards.innerHTML="";
+    var bounds=[];
+    data.access_points.forEach(function(p){
+      var li=document.createElement("li");
+      var coord=p.pinned?('<span class="coords">'+p.latitude+", "+p.longitude+"</span>"):"unpinned, no map pin";
+      li.innerHTML='<b><span class="num'+(p.pinned?"":" unpinned")+'">'+p.order+"</span>"+p.name+"</b><small>Dam Mile "+p.dam_mile+" &middot; River Mile "+p.river_mile+" &middot; "+coord+"</small>";
+      var card=document.createElement("div");
+      card.innerHTML="<h3>"+p.order+". "+p.name+"</h3><p class=\"sub\">Dam Mile "+p.dam_mile+" &middot; River Mile "+p.river_mile+(p.pinned?" &middot; "+coord:" &middot; unpinned")+"</p><p><b>Parking:</b> "+p.parking+"</p><p>"+p.access_notes+"</p><p><b>Trout:</b> "+p.trout+"</p>"+(p.pin_note?"<p class=\"sub\">"+p.pin_note+"</p>":"")+(p.pinned?'<p><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a></p>':"");
+      cards.appendChild(card);
+      if(p.pinned){
+        li.className="pinned";
+        var icon=L.divIcon({className:"pin-wrap",iconSize:[28,28],iconAnchor:[14,14],html:'<div class="pin">'+p.order+"</div>"});
+        var m=L.marker([p.latitude,p.longitude],{icon:icon}).addTo(map)
+          .bindPopup("<b>"+p.order+". "+p.name+"</b><br>Dam Mile "+p.dam_mile+"<br>"+p.parking+'<br><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a>');
+        bounds.push([p.latitude,p.longitude]);
+        li.onclick=function(){map.setView([p.latitude,p.longitude],15);m.openPopup();};
+      }
+      list.appendChild(li);
+    });
+    if(bounds.length) map.fitBounds(bounds,{padding:[30,30]});
+  }).catch(function(e){
+    document.getElementById("list").innerHTML="<li>Access data failed to load. See access-points.json.</li>";
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var BUFFER=4, DAYLIGHT=[7,18];
+  function hour(tok){tok=tok.trim().replace(/\s*(CST|CDT|EST|EDT)$/i,"");
+    if(/^midnight$/i.test(tok))return 0; if(/^noon$/i.test(tok))return 12;
+    var m=tok.match(/(\d{1,2})\s*(AM|PM)/i); var h=parseInt(m[1],10)%12;
+    return h+(m[2].toUpperCase()==="PM"?12:0);}
+  function fmtHour(h){if(h===0||h===24)return "12 AM"; if(h===12)return "12 PM";
+    return h<12?h+" AM":(h-12)+" PM";}
+  function interpret(releases){
+    var plan={};
+    releases.forEach(function(row){
+      var parts=row.Time.split("-"); var s=hour(parts[0]), e=hour(parts[1]);
+      if(e===0)e=24;
+      for(var h=s;h<e;h++) plan[row.Day+"|"+h]=String(row.Generators).trim();
+    });
+    var days=[]; var seen={};
+    releases.forEach(function(r){if(!seen[r.Day]){seen[r.Day]=1;days.push(r.Day);}});
+    return days.map(function(day){
+      var hours=[];
+      for(var h=0;h<24;h++){
+        var g=plan[day+"|"+h]; var status;
+        if(g===undefined)status="unknown";
+        else if(g!=="0")status="gen";
+        else{
+          status="wade";
+          for(var k=1;k<=BUFFER;k++){
+            var ph=h-k; var pd=day;
+            if(ph<0){var d=new Date(day); d.setDate(d.getDate()-1);
+              pd=("0"+(d.getMonth()+1)).slice(-2)+"/"+("0"+d.getDate()).slice(-2)+"/"+d.getFullYear(); ph+=24;}
+            var p=plan[pd+"|"+ph];
+            if(p!==undefined&&p!=="0"){status="settling";break;}
+          }
+        }
+        hours.push({hour:h,generators:(g===undefined?null:g),status:status});
+      }
+      var windows=[],run=null;
+      hours.forEach(function(x){
+        if(x.status==="wade"&&x.hour>=DAYLIGHT[0]&&x.hour<DAYLIGHT[1]){
+          if(!run)run=[x.hour,x.hour]; run[1]=x.hour+1;
+        }else{if(run)windows.push(run);run=null;}
+      });
+      if(run)windows.push(run);
+      var known=hours.filter(function(x){return x.hour>=DAYLIGHT[0]&&x.hour<DAYLIGHT[1]&&x.status!=="unknown";}).length;
+      var verdict=known<(DAYLIGHT[1]-DAYLIGHT[0])?"partial":
+        windows.some(function(w){return w[1]-w[0]>=4;})?"good":windows.length?"short":"no";
+      return {day:day,hours:hours,windows:windows,verdict:verdict};
+    });
+  }
+  function forecastDays(forecast){
+    return (forecast||[]).map(function(f){
+      var cfs=parseFloat(String(f.avg_outflow_cfs).replace(/,/g,""));
+      var status=isNaN(cfs)?"unknown":cfs<=200?"wade":cfs<400?"settling":"gen";
+      var verdict=status==="wade"?"good":status==="settling"?"short":status==="gen"?"no":"partial";
+      var hours=[];
+      for(var h=0;h<24;h++)hours.push({hour:h,generators:null,status:status});
+      return {day:f.day,hours:hours,windows:status==="wade"?[[DAYLIGHT[0],DAYLIGHT[1]]]:[],verdict:verdict,
+        basis:"forecast average outflow "+f.avg_outflow_cfs+" cfs; no hourly unit schedule published for this non-power dam"};
+    });
+  }
+  function render(data,source){
+    var el=document.getElementById("gen-live");
+    var verdictText={good:"Good wading window",short:"Caution: release in the settling band",no:"No wading: high release",partial:"Schedule partial, check TVA"};
+    var html="";
+    if(data.notice)html+='<p class="callout"><b>TVA notice:</b> '+data.notice+"</p>";
+    html+='<div class="gen-meta">';
+    if(data.latest&&data.latest.cfs)html+="<div><b>"+data.latest.cfs+" cfs</b><span>latest observed discharge, "+data.latest.day+" "+data.latest.time+"</span></div>";
+    if(data.latest&&data.latest.reservoir_ft)html+="<div><b>"+data.latest.reservoir_ft+" ft</b><span>reservoir elevation</span></div>";
+    (data.forecast||[]).forEach(function(f){
+      html+="<div><b>"+f.avg_outflow_cfs+" cfs</b><span>forecast avg outflow "+f.day+"</span></div>";});
+    html+="</div>";
+    data.days.forEach(function(d){
+      var wins=d.windows.length?d.windows.map(function(w){return fmtHour(w[0])+" to "+fmtHour(w[1]);}).join(", "):"none in daylight";
+      html+='<p class="gen-verdict '+d.verdict+'">'+d.day+": "+verdictText[d.verdict]+"</p>";
+      html+="<p>Wadeable daylight window: <b>"+wins+"</b> Central."+(d.basis?" Basis: "+d.basis+".":" After the 4-hour settling buffer.")+"</p>";
+      html+='<div class="hourstrip">';
+      d.hours.forEach(function(x){
+        var label=x.status==="gen"&&x.generators&&x.generators!=="0"?x.generators:"";
+        html+='<div class="'+x.status+'" title="'+fmtHour(x.hour)+": "+x.status+(x.generators!==null&&x.generators!==undefined?", generators "+x.generators:"")+'">'+label+"</div>";});
+      html+='</div><div class="hourlabels">';
+      for(var h=0;h<24;h++)html+="<span>"+(h%3===0?fmtHour(h).replace(" ",""):"")+"</span>";
+      html+="</div>";
+    });
+    html+='<p class="sub">Green: wadeable, release 200 cfs or less. Orange: caution band 201 to 399 cfs, or settling within 4 hours after a high release. Red: 400 cfs or higher, no wading, access closures possible. Gray: not published. Source: '+source+".</p>";
+    el.innerHTML=html;
+  }
+  function fromSnapshot(){
+    return fetch("generation.json").then(function(r){return r.json();}).then(function(d){
+      d.days=d.days.map(function(x){return {day:x.date,hours:x.hours,windows:x.windows,verdict:x.verdict,basis:x.basis};});
+      render(d,"TVA data snapshot generated "+d.generated_utc+" UTC; live pull unavailable");
+    });
+  }
+  var base="https://www.tva.com/RestApi/";
+  Promise.all([
+    fetch(base+"generation-releases/NRMT1?format=json").then(function(r){return r.json();}),
+    fetch(base+"observed-data-48-hours/NRMT1?format=json").then(function(r){return r.json();}),
+    fetch(base+"predicted-data/NRMT1?format=json").then(function(r){return r.json();}),
+    fetch(base+"lake-messages/NRMT1?format=json").then(function(r){return r.json();})
+  ]).then(function(parts){
+    var last=parts[1][parts[1].length-1]||{};
+    var forecast=parts[2].map(function(p){return {day:p.Day,avg_outflow_cfs:p.AverageOutflow};});
+    render({
+      notice:(parts[3].filter(function(m){return m.Message&&m.Message.trim();})[0]||{}).Message||"",
+      latest:{day:last.Day,time:last.Time,cfs:last.AverageHourlyDischarge,reservoir_ft:last.ReservoirElevation},
+      forecast:forecast,
+      days:parts[0].length?interpret(parts[0]):forecastDays(forecast)
+    },"live TVA feed, pulled at page load");
+  }).catch(function(){fromSnapshot().catch(function(){
+    document.getElementById("gen-live").innerHTML='<p>Schedule failed to load. Check <a href="https://www.tva.com/environment/lake-levels/normandy">TVA Normandy</a> or call 1-800-238-2264.</p>';});});
+})();
+</script>
+</body>
+</html>
