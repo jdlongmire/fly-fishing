@@ -2,6 +2,18 @@
 
 Tailwater below Tims Ford Dam, Tennessee.
 
+## Contents
+
+- `river-brief.md` - River brief v0.1 (2026-12-28): wade access
+  in downstream order, Tennessee Valley Authority (TVA)
+  generation pattern and safety, gauges, regulations and
+  stocking, rigs, flies, and seasonal patterns, with sources
+  and an unverified list.
+- `access-points.json` - Single source of truth access data
+  set. Every surface derives from it. Garner Ford stays
+  unpinned there until coordinates and public status are
+  verified; no map pin for that point.
+
 ## Stocking and rules
 
 - Tennessee Wildlife Resources Agency (TWRA) stocks the Tims
@@ -20,9 +32,10 @@ Tailwater below Tims Ford Dam, Tennessee.
 
 ## Water
 
-- Tims Ford is a Tennessee Valley Authority (TVA) generation
-  dam. Check the release schedule before wading; generation
-  water is not wading water.
+- Tims Ford is a TVA generation dam. Check the release
+  schedule before wading; generation water is not wading
+  water. Summer runs flow-through with no generation under
+  the boulder darter operation; see the brief.
 - Flow reference: United States Geological Survey (USGS) gauge
   03582000, Elk River above Fayetteville, well downstream of
   the trout reach and a lagging indicator. It alerted at 1,450
@@ -32,6 +45,7 @@ Tailwater below Tims Ford Dam, Tennessee.
 
 Access, rigs, and seasonal observations accumulate in this
 folder as they prove out on the water. Public facts only; no
-personal trip, lodging, or contact details.
+personal trip, lodging, or contact details. No camping or
+local flavor sections for this river.
 
 Human-Curated, AI-Enabled
