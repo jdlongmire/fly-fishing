@@ -4,12 +4,16 @@ Tailwater below Tims Ford Dam, Tennessee.
 
 ## Contents
 
-- `river-brief.md` - River brief v0.1 (2026-12-28): wade access
+- [Elk River Wade Guide](index.html) - Robust guide site:
+  map and downstream list driven by access-points.json,
+  generation, safety, access, float, regulations, rigs,
+  seasonal flies, gauge, downloads.
+- [river-brief.md](river-brief.md) - River brief v0.1 (2026-12-28): wade access
   in downstream order, Tennessee Valley Authority (TVA)
   generation pattern and safety, gauges, regulations and
   stocking, rigs, flies, and seasonal patterns, with sources
   and an unverified list.
-- `access-points.json` - Single source of truth access data
+- [access-points.json](access-points.json) - Single source of truth access data
   set. Every surface derives from it. Garner Ford stays
   unpinned there until coordinates and public status are
   verified; no map pin for that point.
