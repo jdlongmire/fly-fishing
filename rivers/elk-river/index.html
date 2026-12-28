@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elk River Wade Guide: Below Tims Ford Dam</title>
+<meta name="description" content="Wade-fishing access guide for the Elk River tailwater below Tims Ford Dam, Tennessee: access map, generation safety, regulations, rigs, and seasonal flies.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{--ink:#17251f;--muted:#43554d;--paper:#f3f1e9;--card:#fff;--line:#c3d2c9;--river:#0d6e5f;--deep:#084c41;--accent:#a44d16;--warn-bg:#fbe9d9;--warn-line:#d97c2b;--warn-ink:#5f2d05;--danger:#a31d1d;--shadow:0 1px 3px rgba(16,36,28,.14),0 6px 18px rgba(16,36,28,.08);--radius:14px;--serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--river)}h1,h2,h3{font-family:var(--serif);line-height:1.15}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#084c41 0%,#0d6e5f 58%,#a44d16 135%);color:#fff;padding:56px 0 44px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:13px;opacity:.8;margin:0}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:8px 0 12px}.hero h1 span{font-weight:400;opacity:.9}
+.lede{max-width:680px;font-size:18px;opacity:.92}.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats div{border-left:3px solid rgba(255,255,255,.5);padding-left:12px}.stats b{display:block;font-size:26px}.stats span{font-size:13px;opacity:.85}
+.layout{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-top:24px}.sidenav{position:sticky;top:16px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.sidenav h2{font-size:15px;margin:0 0 8px}.sidenav a{display:block;padding:5px 0;text-decoration:none}.sidenav-toggle{display:none}
+.warning{background:var(--warn-bg);border:1.5px solid var(--warn-line);color:var(--warn-ink);padding:14px 18px;margin:0 0 18px;border-radius:var(--radius)}
+.warning strong{color:var(--danger)}section{margin-bottom:28px}
+.card{background:var(--card);padding:22px 24px;border-radius:var(--radius);box-shadow:var(--shadow);border-top:5px solid var(--river)}
+.card h2{margin-top:0}.sub{color:var(--muted);margin-top:2px}.callout{background:#f3f7f9;padding:10px 14px;border-radius:6px;font-size:15px}
+.mapgrid{display:grid;grid-template-columns:1fr 360px;gap:16px}#map{height:560px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+aside{background:var(--card);border-radius:var(--radius);padding:14px;max-height:560px;overflow:auto;box-shadow:var(--shadow);border:1px solid var(--line)}
+.legend{font-size:13px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid #eee}
+#list{list-style:none;padding:0;margin:8px 0 0}#list li{padding:9px 6px;border-bottom:1px solid #f0ece4;border-radius:6px}
+#list li.pinned{cursor:pointer}#list li.pinned:hover{background:#f3f7f9}#list b{display:block;font-size:14px}#list small{color:var(--muted)}
+.coords{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--river);color:#fff;font-size:12px;font-weight:700;margin-right:7px;vertical-align:-4px}
+.num.unpinned{background:#fff;color:var(--danger);border:2px solid var(--danger)}
+.pin{width:28px;height:28px;border-radius:50%;background:var(--river);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cards>div{background:var(--card);padding:18px 22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;margin:4px 6px 4px 0}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.sources{font-size:14px;color:var(--muted)}footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.sidenav{position:static}.mapgrid,.cards{grid-template-columns:1fr}#map{height:420px}aside{max-height:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<p class="eyebrow">South-central Tennessee tailwater</p>
+<h1>Elk River below Tims Ford Dam<br><span>Wade Access Guide</span></h1>
+<p class="lede">Where to park, where to step in, and what to check before you go, on a small stocked trout tailwater that wades better than it floats.</p>
+<div class="stats">
+<div><b>5</b><span>access points, downstream order</span></div>
+<div><b>4</b><span>pinned; Garner Ford unpinned</span></div>
+<div><b>12 mi</b><span>best year-round trout water</span></div>
+<div><b>No generation</b><span>the only safe time to wade</span></div>
+</div></div></header>
+
+<main class="wrap"><div class="layout">
+<nav class="sidenav" aria-label="Guide sections">
+<h2>Guide sections</h2>
+<a href="#generation">Generation outlook</a>
+<a href="#safety">Safety</a>
+<a href="#map-section">Access map</a>
+<a href="#access">Access points</a>
+<a href="#float">Float sections</a>
+<a href="#rules">Regulations and stocking</a>
+<a href="#rigs">Rigs</a>
+<a href="#seasons">Seasonal flies</a>
+<a href="#gauge">Gauge</a>
+<a href="#downloads">Downloads</a>
+<a href="#sources">Sources</a>
+</nav>
+<div class="content">
+
+<section id="generation" class="card">
+<h2>Generation outlook</h2>
+<p class="sub">Tennessee Valley Authority (TVA), Tims Ford Dam, one generating unit</p>
+<p>Check the schedule the evening before and again the morning of. Schedules change without notice, and summer spills may not appear as generation.</p>
+<p>
+<a class="btn" href="https://www.tva.com/environment/lake-levels/tims-ford">TVA Tims Ford lake levels and schedule</a>
+<a class="btn ghost" href="https://www.tva.com/energy/our-power-system/hydroelectric/tims-ford">TVA Tims Ford dam page</a>
+</p>
+<ul>
+<li><b>Phone:</b> TVA line 1-800-238-2264, dam code 50.</li>
+<li><b>Generation flow:</b> roughly 3,000 to 3,800 cubic feet per second (cfs). Not wadeable, boating not recommended.</li>
+<li><b>Minimum flow:</b> sluice release about 230 to 240 cfs in current December operation. Fishable with care on gravel bars, near the top of the wadeable band.</li>
+<li><b>Wadeable band:</b> 70 to 300 cfs dam discharge; great caution above 300 cfs.</li>
+<li><b>Summer pattern:</b> no generation from mid-April to mid-October under the boulder darter operation, flow-through sluice release instead. Fall generation resumes when the Farris Creek temperature monitor drops below 60 degrees Fahrenheit.</li>
+<li><b>Winter pattern observed December 2026</b> (record, not a plan): weekdays usually 5:00 to 11:00 AM and 4:00 to 10:00 PM Central, leaving a midday wading window; weekends usually 7:00 to 10:00 AM.</li>
+</ul>
+</section>
+
+<section class="warning" id="safety" aria-label="Safety">
+<strong>Wade only when TVA is not generating.</strong>
+Depth near the dam rises about 6 feet in 12 to 15 minutes when generation starts. Approximate lag from generation start: Highway 50 bridge 0 minutes, Garner Ford 15, Farris Creek Bridge 45, Old Dam Ford 60. Those figures come from an older guide and are not modern-validated; treat them as planning aids only. Return to normal flow takes 3 to 5 hours, and the local rule is no wading during generation or for up to four hours after it. Rising water means leave the streambed immediately. Know which bank the truck is on, and never cross a riffle that could not be recrossed a foot deeper. Do not park on gravel bars.
+</section>
+
+<section id="map-section">
+<h2>Access map</h2>
+<p class="sub">Numbers run downstream from the dam. Data: <a href="access-points.json">access-points.json</a>, the single source of truth for this guide.</p>
+<div class="mapgrid">
+<div id="map" aria-label="Map of Elk River access points"></div>
+<aside>
+<div class="legend">Solid number: pinned access, tap the row to jump to the pin. Hollow red number: listed but unpinned, no map pin until verified.</div>
+<ol id="list"><li>Loading access points.</li></ol>
+</aside>
+</div>
+</section>
+
+<section id="access" class="card">
+<h2>Access points</h2>
+<p class="sub">Downstream order. River Mile counts upstream from the Tennessee River; the dam is at Elk River Mile 133.3.</p>
+<div id="access-cards">Loading.</div>
+<p class="callout"><b>Private land.</b> Most bank between access points is private. Wade from public access points; do not park on gravel bars or drive across fields.</p>
+<p class="callout"><b>Coordinate trap.</b> A secondary source publishes a Farris Creek Bridge coordinate that actually points at the dam. That coordinate is excluded from this guide and its data set.</p>
+</section>
+
+<section id="float" class="card">
+<h2>Float sections</h2>
+<p>Wading is the best way to fish this river. A float wants a canoe, kayak, or one-person pontoon, at low flow, with a shuttle arranged.</p>
+<div class="cards">
+<div><h3>Highway 50 bridge to Farris Creek Bridge</h3><p>About 8 to 8.8 miles. A long day if fished properly; very early start. Coldest water, gravel bars, riffles, deep pools.</p></div>
+<div><h3>Farris Creek Bridge to Old Dam Ford</h3><p>About 5.4 to 5.5 miles. Fits a day better. Wide gravel riffles and long pools, lower end of the heavily stocked water.</p></div>
+</div>
+<p>Never float or wade on generation water. Smith Island, a quarter mile below Farris Creek Bridge, is cut off during generation and is not an escape.</p>
+</section>
+
+<section id="rules" class="card">
+<h2>Regulations and stocking</h2>
+<p class="sub">Tennessee Wildlife Resources Agency (TWRA), reverified 2026-12-28</p>
+<ul>
+<li><b>Special trout regulation:</b> Elk River from Tims Ford Dam to the Interstate 65 bridge, including tributaries.</li>
+<li><b>Brown trout:</b> 20-inch minimum, one per day.</li>
+<li><b>Total creel:</b> seven trout per day, all species combined.</li>
+<li><b>Stocking:</b> March through December, brook, brown, cutthroat, and rainbow trout. No stocking in January and February; December fish carry through winter.</li>
+<li><b>License:</b> Tennessee fishing license plus trout license. No fly-only or artificial-only rule is listed for this reach.</li>
+<li>Browns are the carryover fish; the 20-inch rule is what protects them.</li>
+</ul>
+<p><a href="https://www.tn.gov/twra/fishing-regs/trout-regulations.html">TWRA trout regulations</a> &middot; <a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">TWRA trout stocking</a></p>
+</section>
+
+<section id="rigs" class="card">
+<h2>Rigs</h2>
+<p class="sub">Two-fly nymph rig, established pattern from the other river guides</p>
+<ul>
+<li>Indicator or bounce rig, leader 9 to 12 feet, tippet 5X to 7X for midge work. Rod 4-weight to 6-weight.</li>
+<li>Top fly: egg pattern, size 16, especially early in the day.</li>
+<li>Point fly: size 16, Red Butt when caddis are active, Cheatin Mama for midges.</li>
+<li>Scud first on this water: olive or tan scud 16 to 18, Pheasant Tail 18, Zebra Midge 18 to 22.</li>
+<li>Deep pools: olive Woolly Bugger or sculpin stripped slow for a brown.</li>
+</ul>
+</section>
+
+<section id="seasons" class="card">
+<h2>Seasonal flies</h2>
+<p>Forage runs scuds first, midges year-round, some mayflies and caddis. Hatches are light and not dependable, so nymph and attractor work carries the day. No published hatch calendar exists for this water; this table is a starting point for on-water correction.</p>
+<table>
+<tr><th>Season</th><th>What is happening</th><th>Flies</th></tr>
+<tr><td>Winter, Dec to Feb</td><td>Midges, small nymphs, slower pools on mild afternoons between releases</td><td>Zebra Midge 18-22, Pheasant Tail 18, scud 16-18, egg 14-16, Griffith Gnat 20</td></tr>
+<tr><td>Spring, Mar to Apr</td><td>Stocking resumes, blue-winged olives on cloudy days, first caddis, sulphurs starting</td><td>Parachute blue-winged olive 18-20, Elk Hair Caddis 16, sulphur dry 12-16, Woolly Bugger 8-10</td></tr>
+<tr><td>Early summer, May to Jul</td><td>Sulphurs and caddis in evenings, attractor dries; fish higher as water warms</td><td>Sulphur dun 16-18, soft hackle 16, Elk Hair Caddis 16, attractors 12-16</td></tr>
+<tr><td>Late summer, Aug to Sep</td><td>Terrestrials along grassy banks; trout water contracted toward the dam</td><td>Foam beetle 14, ant 16, hopper 10-12, dry-dropper with scud</td></tr>
+<tr><td>Fall, Oct to Nov</td><td>Blue-winged olives on gray days, streamers for bigger browns; generation resumes</td><td>Parachute blue-winged olive 18-20, olive Woolly Bugger 6-8, sculpin</td></tr>
+</table>
+</section>
+
+<section id="gauge" class="card">
+<h2>Gauge</h2>
+<p class="sub">United States Geological Survey (USGS) 03582000, Elk River above Fayetteville</p>
+<p>The serving gauge, with hard limits: it sits well below the end of the trout water, reads dam release plus every tributary between, and reads it late. No published wading threshold exists for this station. An inferred 200 to 400 cfs band from no-generation periods is a reference only, not a safety number. TVA schedule first, gauge second. The old gauge below the dam, USGS 03580750, was discontinued after 1976; no live gauge exists in the trout reach.</p>
+</section>
+
+<section id="downloads" class="card">
+<h2>Downloads</h2>
+<p>Pinned access points only. Garner Ford is excluded until verified.</p>
+<p>
+<a class="btn" href="elk-river-access.kml" download>Access points KML</a>
+<a class="btn" href="elk-river-access.gpx" download>Access points GPX</a>
+<a class="btn ghost" href="access-points.json">Access data JSON</a>
+<a class="btn ghost" href="river-brief.md">River brief v0.1</a>
+</p>
+</section>
+
+<section id="sources" class="sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">TWRA trout stocking</a> and <a href="https://www.tn.gov/twra/fishing-regs/trout-regulations.html">TWRA trout regulations</a></li>
+<li><a href="https://www.tva.com/energy/our-power-system/hydroelectric/tims-ford">TVA Tims Ford</a>; <a href="https://www.tva.com/about-tva/our-history/built-for-the-people/running-hot-and-cold">TVA Running Hot and Cold</a> (boulder darter operation)</li>
+<li><a href="https://ontheflysouth.com/tims-ford-tailwater-trout/">On The Fly South, Tims Ford tailwater</a> (access miles, flies, catch rate)</li>
+<li>Older tailwater guide, Fishing the Elk River, Tims Ford Tailwater (lag factors, wadeable band, access detail)</li>
+<li>Access coordinates from TWRA boating and fishing access records as reproduced by agency-derived listings, cross-checked across sources</li>
+</ul>
+<p><b>Unverified:</b> Garner Ford coordinates and public status; Highway 50 dam-mile figure; modern lag validation; gauge wading threshold; Old Dam Ford hours; 2027 stocking dates; summer spill notification.</p>
+</section>
+
+</div></div></main>
+<footer><div class="wrap">Elk River Wade Guide v0.1, 2026-12-28. Public facts only. Human-Curated, AI-Enabled.</div></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  var map=L.map("map",{scrollWheelZoom:false}).setView([35.16,-86.32],11);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
+  fetch("access-points.json").then(function(r){return r.json();}).then(function(data){
+    var list=document.getElementById("list"); list.innerHTML="";
+    var cards=document.getElementById("access-cards"); cards.innerHTML="";
+    var bounds=[];
+    data.access_points.forEach(function(p){
+      var li=document.createElement("li");
+      var coord=p.pinned?('<span class="coords">'+p.latitude+", "+p.longitude+"</span>"):"unpinned, no map pin";
+      li.innerHTML='<b><span class="num'+(p.pinned?"":" unpinned")+'">'+p.order+"</span>"+p.name+"</b><small>Dam Mile "+p.dam_mile+" &middot; River Mile "+p.river_mile+" &middot; "+coord+"</small>";
+      var card=document.createElement("div");
+      card.innerHTML="<h3>"+p.order+". "+p.name+"</h3><p class=\"sub\">Dam Mile "+p.dam_mile+" &middot; River Mile "+p.river_mile+(p.pinned?" &middot; "+coord:" &middot; unpinned")+"</p><p><b>Parking:</b> "+p.parking+"</p><p>"+p.access_notes+"</p><p><b>Trout:</b> "+p.trout+"</p>"+(p.pin_note?"<p class=\"sub\">"+p.pin_note+"</p>":"")+(p.pinned?'<p><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a></p>':"");
+      cards.appendChild(card);
+      if(p.pinned){
+        li.className="pinned";
+        var icon=L.divIcon({className:"pin-wrap",iconSize:[28,28],iconAnchor:[14,14],html:'<div class="pin">'+p.order+"</div>"});
+        var m=L.marker([p.latitude,p.longitude],{icon:icon}).addTo(map)
+          .bindPopup("<b>"+p.order+". "+p.name+"</b><br>Dam Mile "+p.dam_mile+"<br>"+p.parking+'<br><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a>');
+        bounds.push([p.latitude,p.longitude]);
+        li.onclick=function(){map.setView([p.latitude,p.longitude],15);m.openPopup();};
+      }
+      list.appendChild(li);
+    });
+    if(bounds.length) map.fitBounds(bounds,{padding:[30,30]});
+  }).catch(function(e){
+    document.getElementById("list").innerHTML="<li>Access data failed to load. See access-points.json.</li>";
+  });
+})();
+</script>
+</body>
+</html>
