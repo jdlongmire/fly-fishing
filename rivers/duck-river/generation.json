@@ -1,0 +1,442 @@
+{
+ "generated_utc": "2026-12-28T11:48+00:00",
+ "dam": "Normandy Dam",
+ "code": "NRMT1",
+ "timezone": "Central",
+ "buffer_hours": 4,
+ "buffer_note": "Normandy is a non-power dam, so TVA publishes no hourly generation schedule; the generation-releases feed returns empty. Guide allowance: no wading during a high release or for 4 hours after it drops back to wadeable flow. Ideal wading at a release of 200 cfs or less; Dement Bridge and Three Forks Bridge access can close at 400 cfs or higher.",
+ "rules": {
+  "daylight_central": [
+   7,
+   18
+  ],
+  "good_window_hours": 4
+ },
+ "latest": {
+  "day": "12/28/2026",
+  "time": "4 AM CST",
+  "cfs": "80",
+  "reservoir_ft": "865.09",
+  "tailwater_ft": "789.42"
+ },
+ "forecast": [
+  {
+   "day": "12/28/2026",
+   "avg_outflow_cfs": "80",
+   "avg_inflow_cfs": "59"
+  },
+  {
+   "day": "12/29/2026",
+   "avg_outflow_cfs": "80",
+   "avg_inflow_cfs": "50"
+  },
+  {
+   "day": "12/30/2026",
+   "avg_outflow_cfs": "80",
+   "avg_inflow_cfs": "40"
+  }
+ ],
+ "notice": "Normandy will be releasing approximately 85 cfs until further notice.",
+ "releases_raw": [],
+ "days": [
+  {
+   "date": "2026-12-28",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": null,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good",
+   "basis": "forecast average outflow, no hourly unit schedule published"
+  },
+  {
+   "date": "2026-12-29",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": null,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good",
+   "basis": "forecast average outflow, no hourly unit schedule published"
+  },
+  {
+   "date": "2026-12-30",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": null,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good",
+   "basis": "forecast average outflow, no hourly unit schedule published"
+  }
+ ]
+}
