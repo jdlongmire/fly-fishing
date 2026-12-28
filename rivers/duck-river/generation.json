@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T11:55+00:00",
+ "generated_utc": "2026-12-28T22:34+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -14,29 +14,29 @@
  },
  "latest": {
   "day": "12/28/2026",
-  "time": "4 AM CST",
-  "cfs": "80",
-  "reservoir_ft": "865.09",
-  "tailwater_ft": "789.42"
+  "time": "3 PM CST",
+  "cfs": "65",
+  "reservoir_ft": "865.08",
+  "tailwater_ft": "789.30"
  },
  "forecast": [
   {
    "day": "12/28/2026",
-   "avg_outflow_cfs": "80",
-   "avg_inflow_cfs": "59"
+   "avg_outflow_cfs": "73",
+   "avg_inflow_cfs": "53"
   },
   {
    "day": "12/29/2026",
-   "avg_outflow_cfs": "80",
-   "avg_inflow_cfs": "50"
+   "avg_outflow_cfs": "70",
+   "avg_inflow_cfs": "59"
   },
   {
    "day": "12/30/2026",
-   "avg_outflow_cfs": "80",
-   "avg_inflow_cfs": "40"
+   "avg_outflow_cfs": "70",
+   "avg_inflow_cfs": "50"
   }
  ],
- "notice": "Normandy will be releasing approximately 85 cfs until further notice.",
+ "notice": "Normandy will be releasing approximately 65 cfs until further notice.",
  "releases_raw": [],
  "days": [
   {

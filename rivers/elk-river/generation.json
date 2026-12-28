@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T11:55+00:00",
+ "generated_utc": "2026-12-28T22:34+00:00",
  "dam": "Tims Ford Dam",
  "code": "TMFT1",
  "timezone": "Central",
@@ -14,26 +14,26 @@
  },
  "latest": {
   "day": "12/28/2026",
-  "time": "5 AM CST",
+  "time": "4 PM CST",
   "cfs": "230",
   "reservoir_ft": "874.13",
-  "tailwater_ft": "743.70"
+  "tailwater_ft": "743.69"
  },
  "forecast": [
   {
    "day": "12/28/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "308"
+   "avg_inflow_cfs": "300"
   },
   {
    "day": "12/29/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "193"
+   "avg_inflow_cfs": "163"
   },
   {
    "day": "12/30/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "148"
+   "avg_inflow_cfs": "120"
   }
  ],
  "notice": "Tims Ford will be sluicing 240 cfs until further notice.",
@@ -42,11 +42,148 @@
    "Day": "12/28/2026",
    "Time": "Midnight - Midnight CST",
    "Generators": "0"
+  },
+  {
+   "Day": "12/29/2026",
+   "Time": "Midnight - Midnight CST",
+   "Generators": "0"
   }
  ],
  "days": [
   {
    "date": "2026-12-28",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": "0",
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good"
+  },
+  {
+   "date": "2026-12-29",
    "hours": [
     {
      "hour": 0,
