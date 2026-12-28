@@ -1,0 +1,181 @@
+{
+ "generated_utc": "2026-12-28T11:47+00:00",
+ "dam": "Tims Ford Dam",
+ "code": "TMFT1",
+ "timezone": "Central",
+ "buffer_hours": 4,
+ "buffer_note": "No wading during generation or for up to 4 hours after it stops, per the local rule. Lag to Farris Creek Bridge is about 45 minutes and to Old Dam Ford about 60 minutes on older-guide figures, not modern-validated.",
+ "rules": {
+  "daylight_central": [
+   7,
+   18
+  ],
+  "good_window_hours": 4
+ },
+ "latest": {
+  "day": "12/28/2026",
+  "time": "5 AM CST",
+  "cfs": "230",
+  "reservoir_ft": "874.13",
+  "tailwater_ft": "743.70"
+ },
+ "forecast": [
+  {
+   "day": "12/28/2026",
+   "avg_outflow_cfs": "240",
+   "avg_inflow_cfs": "308"
+  },
+  {
+   "day": "12/29/2026",
+   "avg_outflow_cfs": "240",
+   "avg_inflow_cfs": "193"
+  },
+  {
+   "day": "12/30/2026",
+   "avg_outflow_cfs": "240",
+   "avg_inflow_cfs": "148"
+  }
+ ],
+ "notice": "Tims Ford will be sluicing 240 cfs until further notice.",
+ "releases_raw": [
+  {
+   "Day": "12/28/2026",
+   "Time": "Midnight - Midnight CST",
+   "Generators": "0"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-28",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": "0",
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good"
+  }
+ ]
+}

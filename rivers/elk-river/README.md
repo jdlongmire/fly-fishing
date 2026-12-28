@@ -8,6 +8,11 @@ Tailwater below Tims Ford Dam, Tennessee.
   map and downstream list driven by access-points.json,
   generation, safety, access, float, regulations, rigs,
   seasonal flies, gauge, downloads.
+- [generation.json](generation.json) - Tennessee Valley
+  Authority (TVA) generation schedule snapshot for Tims
+  Ford Dam, interpreted for wading; the guide site pulls
+  the live TVA feed at page load and falls back to this
+  snapshot. Refresh: scripts/fetch_generation.py.
 - [river-brief.md](river-brief.md) - River brief v0.1 (2026-12-28): wade access
   in downstream order, Tennessee Valley Authority (TVA)
   generation pattern and safety, gauges, regulations and
