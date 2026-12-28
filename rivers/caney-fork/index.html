@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caney Fork Wade Guide: Below Center Hill Dam</title>
+<meta name="description" content="Wade-fishing access guide for the Caney Fork tailwater below Center Hill Dam, Tennessee: generation schedule first, then safety, access map, regulations, rigs, and seasonal flies.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{--ink:#17251f;--muted:#43554d;--paper:#f3f1e9;--card:#fff;--line:#c3d2c9;--river:#0d6e5f;--deep:#084c41;--accent:#a44d16;--warn-bg:#fbe9d9;--warn-line:#d97c2b;--warn-ink:#5f2d05;--danger:#a31d1d;--shadow:0 1px 3px rgba(16,36,28,.14),0 6px 18px rgba(16,36,28,.08);--radius:14px;--serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--river)}h1,h2,h3{font-family:var(--serif);line-height:1.15}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#084c41 0%,#0d6e5f 58%,#a44d16 135%);color:#fff;padding:56px 0 44px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:13px;opacity:.8;margin:0}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:8px 0 12px}.hero h1 span{font-weight:400;opacity:.9}
+.lede{max-width:680px;font-size:18px;opacity:.92}.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats div{border-left:3px solid rgba(255,255,255,.5);padding-left:12px}.stats b{display:block;font-size:26px}.stats span{font-size:13px;opacity:.85}
+.layout{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-top:24px}.sidenav{position:sticky;top:16px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.sidenav h2{font-size:15px;margin:0 0 8px}.sidenav a{display:block;padding:5px 0;text-decoration:none}.sidenav-toggle{display:none}
+.warning{background:var(--warn-bg);border:1.5px solid var(--warn-line);color:var(--warn-ink);padding:14px 18px;margin:0 0 18px;border-radius:var(--radius)}
+.warning strong{color:var(--danger)}section{margin-bottom:28px}
+.card{background:var(--card);padding:22px 24px;border-radius:var(--radius);box-shadow:var(--shadow);border-top:5px solid var(--river)}
+.card h2{margin-top:0}.sub{color:var(--muted);margin-top:2px}.callout{background:#f3f7f9;padding:10px 14px;border-radius:6px;font-size:15px}
+.mapgrid{display:grid;grid-template-columns:1fr 360px;gap:16px}#map{height:560px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+aside{background:var(--card);border-radius:var(--radius);padding:14px;max-height:560px;overflow:auto;box-shadow:var(--shadow);border:1px solid var(--line)}
+.legend{font-size:13px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid #eee}
+#list{list-style:none;padding:0;margin:8px 0 0}#list li{padding:9px 6px;border-bottom:1px solid #f0ece4;border-radius:6px}
+#list li.pinned{cursor:pointer}#list li.pinned:hover{background:#f3f7f9}#list b{display:block;font-size:14px}#list small{color:var(--muted)}
+.coords{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--river);color:#fff;font-size:12px;font-weight:700;margin-right:7px;vertical-align:-4px}
+.num.unpinned{background:#fff;color:var(--danger);border:2px solid var(--danger)}
+.pin{width:28px;height:28px;border-radius:50%;background:var(--river);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cards>div{background:var(--card);padding:18px 22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;margin:4px 6px 4px 0}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.sources{font-size:14px;color:var(--muted)}footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
+.gen-top{margin-top:24px;border-top:5px solid var(--accent)}
+.gen-verdict{font-size:20px;font-weight:700}.gen-verdict.good{color:var(--river)}.gen-verdict.no{color:var(--danger)}.gen-verdict.short,.gen-verdict.partial{color:var(--warn-line)}
+.hourstrip{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;margin:10px 0 4px}
+.hourstrip div{height:34px;border-radius:4px;font-size:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.hourstrip .wade{background:#2e8b6e}.hourstrip .gen{background:var(--danger)}.hourstrip .settling{background:#d97c2b}.hourstrip .unknown{background:#9aa5a0}
+.hourlabels{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;font-size:9px;color:var(--muted);text-align:center}
+.gen-meta{display:flex;gap:24px;flex-wrap:wrap;margin:10px 0}.gen-meta b{display:block;font-size:20px}.gen-meta span{font-size:12px;color:var(--muted)}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.sidenav{position:static}.mapgrid,.cards{grid-template-columns:1fr}#map{height:420px}aside{max-height:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<p class="eyebrow">Middle Tennessee tailwater</p>
+<h1>Caney Fork below Center Hill Dam<br><span>Wade Access Guide</span></h1>
+<p class="lede">The generation schedule is the first data point on this river. Check it, then where to park, where to step in, and when to leave.</p>
+<div class="stats">
+<div><b>8</b><span>access points, downstream order</span></div>
+<div><b>3 units</b><span>45 megawatts each at Center Hill</span></div>
+<div><b>26.5 mi</b><span>dam to the Cumberland River</span></div>
+<div><b>No generation</b><span>the only safe time to wade</span></div>
+</div></div></header>
+
+<main class="wrap">
+<section id="generation" class="card gen-top" aria-label="Generation schedule and wading outlook">
+<h2>Generation schedule: Center Hill Dam</h2>
+<p class="sub">United States Army Corps of Engineers (USACE) Nashville District preschedule, the first data point for any Caney Fork day. Central time. Schedules change without notice; never rely on a schedule for safety.</p>
+<div id="gen-live"><p>Loading the preschedule snapshot.</p></div>
+<details>
+<summary>Generation pattern and wading bands</summary>
+<ul>
+<li><b>Source:</b> <a href="https://www.lrn-wc.usace.army.mil/preschedule.shtml">USACE Nashville District preschedule</a>, hourly megawatts (MW) by dam. Center Hill 45 to 55 MW is one unit; above that is two or more. Rows are hour-ending. Next-day schedule usually posts the afternoon before. The preschedule page does not allow a static site to pull it live in the browser, so this guide reads a snapshot refreshed by scripts/fetch_generation.py; check the source link for the current posting.</li>
+<li><b>Phone:</b> Tennessee Valley Authority (TVA) line 1-800-238-2264, Center Hill code 37, carries discharge and generation information for this dam.</li>
+<li><b>Units:</b> three units, about 45 MW each. One unit discharges roughly 3,500 to 3,750 cubic feet per second (cfs). Generation water is boat water, never wading water.</li>
+<li><b>Minimum flow:</b> seasonal continuous minimum about 250 cfs through the orifice gate in the low-flow season through November; no-generation gauge readings at Stonewall settle roughly 310 to 400 cfs. Wadeable band at Stonewall about 300 to 500 cfs; above about 1,300 cfs water is on its way or already there.</li>
+<li><b>Buffer used above:</b> 3 hours after generation stops marked settling, a dam-reach allowance. Drain-down downstream runs longer: Lancaster at least 3 hours, Happy Hollow 6 to 7, Betty's Island 8 or more after a long run.</li>
+<li><b>Pulse arrival:</b> Lancaster about 45 minutes after a unit starts, Happy Hollow about 1.5 hours, Betty's Island just short of 3 hours, Stonewall Bridge about 6 hours, Carthage ball fields about 9 hours. Downstream calm proves nothing about the dam.</li>
+<li><b>Ramp-up:</b> since June 30, 2024, one unit comes on in the first hour and the other two together in the second, under the current Water Control Manual.</li>
+</ul>
+<p><a class="btn" href="https://www.lrn-wc.usace.army.mil/preschedule.shtml">USACE preschedule</a>
+<a class="btn ghost" href="generation.json">Schedule data JSON</a></p>
+</details>
+</section>
+</main>
+<main class="wrap"><div class="layout">
+<nav class="sidenav" aria-label="Guide sections">
+<h2>Guide sections</h2>
+<a href="#generation">Generation outlook</a>
+<a href="#safety">Safety</a>
+<a href="#map-section">Access map</a>
+<a href="#access">Access points</a>
+<a href="#float">Float sections</a>
+<a href="#rules">Regulations and stocking</a>
+<a href="#rigs">Rigs</a>
+<a href="#seasons">Seasonal flies</a>
+<a href="#gauge">Gauge</a>
+<a href="#downloads">Downloads</a>
+<a href="#sources">Sources</a>
+</nav>
+<div class="content">
+
+<section class="warning" id="safety" aria-label="Safety">
+<strong>Wade only on a confirmed no-generation window, with a leave time set before you start.</strong>
+Most tailwater accidents are schedule accidents. Never wade generation flow and never cross a channel that cannot be recrossed on rising water; rising water closes the shallow crossing behind you first. A horn, a rising edge, or debris moving faster is a get-out signal, not a wait-and-see signal. Downstream calm proves nothing: the pulse takes about 45 minutes to Lancaster, 1.5 hours to Happy Hollow, just short of 3 hours to Betty's Island, and about 6 hours to Stonewall. Cold water year-round; dress for immersion, wading belt snug, staff and studded soles on algae-slick rock. Fog below the dam can erase landmarks; know the exit bearing before it is needed.
+</section>
+
+<section id="map-section">
+<h2>Access map</h2>
+<p class="sub">Numbers run downstream from the dam. Data: <a href="access-points.json">access-points.json</a>, the single source of truth for this guide. Coordinates are Tennessee Wildlife Resources Agency (TWRA) geographic information system access records as reproduced in secondary listings, cross-checked 2026-12-28.</p>
+<div class="mapgrid">
+<div id="map" aria-label="Map of Caney Fork access points"></div>
+<aside>
+<div class="legend">Tap a row to jump to its pin. All eight points are pinned from agency access records; confirm parking and hours on site.</div>
+<ol id="list"><li>Loading access points.</li></ol>
+</aside>
+</div>
+</section>
+
+<section id="access" class="card">
+<h2>Access points</h2>
+<p class="sub">Downstream order. River Mile counts upstream from the Cumberland River; Center Hill Dam is at about River Mile 26.6.</p>
+<div id="access-cards">Loading.</div>
+<p class="callout"><b>Private land.</b> Respect posted boundaries. When in doubt, stay in the public access area. Note the exit before wading in.</p>
+</section>
+
+<section id="float" class="card">
+<h2>Float sections</h2>
+<p>Floating runs on generation water or a long base-flow day; wading runs on no generation. Know which river the schedule is giving before choosing.</p>
+<div class="cards">
+<div><h3>Long Branch to Happy Hollow</h3><p>About 5.2 to 5.4 miles. The classic upper float through the coldest, most stocked water. Busy with waders near the dam at base flow; give them room.</p></div>
+<div><h3>Happy Hollow to Betty's Island</h3><p>About 3.4 miles under the railroad and Interstate 40 bridges, past the welcome center access. Shoals get bony at minimum flow.</p></div>
+<div><h3>Betty's Island to Stonewall</h3><p>About 6.7 miles past Kirby Lane. Quieter, bigger, slower water; slow at minimum flow, plan on rowing.</p></div>
+<div><h3>Stonewall to the Cumberland River</h3><p>About 11.8 miles of warming, slackening water below the trout reach.</p></div>
+</div>
+</section>
+
+<section id="rules" class="card">
+<h2>Regulations and stocking</h2>
+<p class="sub">Tennessee Wildlife Resources Agency (TWRA), reverified 2026-12-28</p>
+<ul>
+<li><b>Special trout regulation:</b> Caney Fork River from Center Hill Dam to the Cumberland River, including tributaries.</li>
+<li><b>Total creel:</b> five trout per day, all species combined.</li>
+<li><b>Rainbow, brook, and cutthroat trout:</b> five per day each within the total, 14 to 20 inch protected length range, only one fish over 20 inches may be harvested.</li>
+<li><b>Brown trout:</b> one per day, 24-inch minimum. The rule that grows the big browns this river is known for.</li>
+<li><b>Stocking:</b> March through December, rainbow, brook, brown, and cutthroat trout. January and February are the pause; fall and December fish hold over through winter.</li>
+<li><b>Stocking points:</b> Long Branch, Buffalo Valley, Happy Hollow, Betty's Island, and Gordonsville (Stonewall ramp).</li>
+<li><b>License:</b> Tennessee fishing license plus trout license.</li>
+</ul>
+<p><a href="https://www.tn.gov/twra/fishing-regs/trout-regulations.html">TWRA trout regulations</a> &middot; <a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">TWRA trout stocking</a></p>
+</section>
+
+<section id="rigs" class="card">
+<h2>Rigs</h2>
+<p class="sub">Starting points for base-flow wading; adjust to what the fish show</p>
+<ul>
+<li><b>Midge and scud tandem under an indicator:</b> Zebra Midge 18 to 22 over a scud or sowbug 14 to 18, long light tippet, dead drift through shoals and seams. The default winter and low-water rig.</li>
+<li><b>Blue-winged olive dry or emerger 18 to 22</b> when olives show on overcast, calm water, late morning into afternoon. Size 20 is the working default.</li>
+<li><b>Griffith's Gnat and small midge emergers 20 to 26</b> for midge rises in slow water around midday.</li>
+<li><b>Streamer for browns:</b> sculpin or Woolly Bugger 4 to 8, swung or stripped from the bank at low light or on the edge of generation water, from a safe position only.</li>
+<li><b>Egg patterns 12 to 14</b> in season below spawning activity, fished deep in the runs.</li>
+<li>Fresh stocked fish hold near access points; holdovers spread into shoals, wood, and deeper seams. Pressured fish in clear base flow reward small flies, light tippet, and a slow approach over fly changes.</li>
+</ul>
+</section>
+
+<section id="seasons" class="card">
+<h2>Seasonal notes</h2>
+<p>Midge and sowbug water first, blue-winged olives on grey days, sulphurs in the dam-reach flats in season. Generation windows decide the day more than temperature does.</p>
+<table>
+<tr><th>Season</th><th>What is happening</th><th>Flies</th></tr>
+<tr><td>Winter, Dec to Feb</td><td>Stocking pause; holdover fish, base-flow midge and scud fishing, olives on grey afternoons, low clear water</td><td>Zebra Midge 18-22, scud 14-18, blue-winged olive 20, Griffith's Gnat 20-26</td></tr>
+<tr><td>Spring, Mar to May</td><td>Stocking resumes in March; higher flows and more generation as the lake is managed for flood storage; sulphurs building in the upper river</td><td>Sulphur dry and emerger, soft hackle, scud and midge tandem, Woolly Bugger</td></tr>
+<tr><td>Summer, Jun to Aug</td><td>Cold tailwater against warm air: fog, midges, early and late windows; recreational generation can put water on in the afternoon; 250 cfs seasonal minimum flow</td><td>Midge emergers, terrestrials along grassy banks, sulphur evenings near the dam</td></tr>
+<tr><td>Fall, Sep to Nov</td><td>Browns move and color up; streamer water at low light; leave spawning fish alone; minimum flow held through November</td><td>Sculpin and Woolly Bugger 4-8, egg 12-14, blue-winged olive 18-22</td></tr>
+</table>
+</section>
+
+<section id="gauge" class="card">
+<h2>Gauge</h2>
+<p class="sub">United States Geological Survey (USGS) 03424860, Caney Fork at Stonewall</p>
+<div id="gauge-live"><p>Loading the live gauge reading.</p></div>
+<p>The gauge sits in the middle-lower tailwater at Stonewall, so it lags dam releases by hours. It confirms, it does not warn. Falling or steady at base flow means the window the preschedule promised is holding; rising at Stonewall means generation water is already well downstream, so get out. No-generation readings settle roughly 310 to 400 cfs; one unit pushes the gauge to roughly 3,300 to 3,500 cfs. Schedule first, gauge second. The dam-reach station USGS 03424010 is field measurements only, with no live series.</p>
+</section>
+
+<section id="downloads" class="card">
+<h2>Downloads</h2>
+<p>All eight pinned access points, generated from access-points.json.</p>
+<p>
+<a class="btn" href="caney-fork-access.kml" download>Access points KML</a>
+<a class="btn" href="caney-fork-access.gpx" download>Access points GPX</a>
+<a class="btn ghost" href="access-points.json">Access data JSON</a>
+<a class="btn ghost" href="generation.json">Generation data JSON</a>
+</p>
+</section>
+
+<section id="sources" class="sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.lrn-wc.usace.army.mil/preschedule.shtml">United States Army Corps of Engineers Nashville District preschedule</a> (hourly generation, megawatt to unit note)</li>
+<li><a href="https://www.tn.gov/twra/fishing-regs/trout-regulations.html">Tennessee Wildlife Resources Agency trout regulations</a> and <a href="https://www.tn.gov/twra/fishing/trout-information-stockings.html">trout stocking</a> (special regulation, species, months)</li>
+<li>Tennessee Wildlife Resources Agency geographic information system boating and fishing access records as reproduced in secondary listings, cross-checked across sources 2026-12-28 (coordinates, ramps, parking, hours)</li>
+<li>United States Geological Survey gauge 03424860, Caney Fork at Stonewall (live discharge and gage height)</li>
+<li>Corps of Engineers Nashville District reporting on the orifice gate and 250 cfs seasonal minimum flow; Center Hill Water Control Manual environmental assessment (unit discharge about 3,750 cfs)</li>
+<li>Published local timing tables for pulse arrival and drain-down (Trout Zone Anglers and Middle Tennessee Fly Fishers figures as reproduced in secondary guides)</li>
+</ul>
+<p><b>Unverified:</b> river miles for Buffalo Valley, the tailwater pier, and Stonewall; modern validation of pulse and drain-down timing; current-season stocking dates and quantities; fee and season details at Corps recreation areas.</p>
+</section>
+
+</div></div></main>
+<footer><div class="wrap">Caney Fork Wade Guide v0.1, 2026-12-28. Public facts only. Human-Curated, AI-Enabled.</div></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  var map=L.map("map",{scrollWheelZoom:false}).setView([36.14,-85.85],11);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
+  fetch("access-points.json").then(function(r){return r.json();}).then(function(data){
+    var list=document.getElementById("list"); list.innerHTML="";
+    var cards=document.getElementById("access-cards"); cards.innerHTML="";
+    var bounds=[];
+    data.access_points.forEach(function(p){
+      var li=document.createElement("li");
+      var coord=p.pinned?('<span class="coords">'+p.latitude+", "+p.longitude+"</span>"):"unpinned, no map pin";
+      li.innerHTML='<b><span class="num'+(p.pinned?"":" unpinned")+'">'+p.order+"</span>"+p.name+"</b><small>River Mile "+(p.river_mile===null?"not verified":p.river_mile)+" &middot; "+coord+"</small>";
+      var card=document.createElement("div");
+      card.innerHTML="<h3>"+p.order+". "+p.name+"</h3><p class=\"sub\">River Mile "+(p.river_mile===null?"not verified":p.river_mile)+(p.pinned?" &middot; "+coord:" &middot; unpinned")+"</p><p><b>Parking:</b> "+p.parking+"</p><p>"+p.access_notes+"</p><p><b>Trout:</b> "+p.trout+"</p>"+"<p><b>Generation lag:</b> "+p.lag+"</p><p class=\"sub\">"+p.manager+"</p>"+(p.pin_note?"<p class=\"sub\">"+p.pin_note+"</p>":"")+(p.pinned?'<p><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a></p>':"");
+      cards.appendChild(card);
+      if(p.pinned){
+        li.className="pinned";
+        var icon=L.divIcon({className:"pin-wrap",iconSize:[28,28],iconAnchor:[14,14],html:'<div class="pin">'+p.order+"</div>"});
+        var m=L.marker([p.latitude,p.longitude],{icon:icon}).addTo(map)
+          .bindPopup("<b>"+p.order+". "+p.name+"</b><br>River Mile "+(p.river_mile===null?"not verified":p.river_mile)+"<br>"+p.parking+'<br><a href="https://www.google.com/maps/dir/?api=1&destination='+p.latitude+","+p.longitude+'" target="_blank" rel="noopener">Directions</a>');
+        bounds.push([p.latitude,p.longitude]);
+        li.onclick=function(){map.setView([p.latitude,p.longitude],15);m.openPopup();};
+      }
+      list.appendChild(li);
+    });
+    if(bounds.length) map.fitBounds(bounds,{padding:[30,30]});
+  }).catch(function(e){
+    document.getElementById("list").innerHTML="<li>Access data failed to load. See access-points.json.</li>";
+  });
+})();
+</script>
+
+<script>
+(function(){
+  function fmtHour(h){if(h===0||h===24)return "12 AM"; if(h===12)return "12 PM";
+    return h<12?h+" AM":(h-12)+" PM";}
+  fetch("generation.json").then(function(r){return r.json();}).then(function(d){
+    var el=document.getElementById("gen-live");
+    var verdictText={good:"Good wading window",short:"Short wading window",no:"No wading window",partial:"Schedule partial, check the preschedule"};
+    var html="";
+    d.days.forEach(function(day){
+      var wins=day.windows.length?day.windows.map(function(w){return fmtHour(w[0])+" to "+fmtHour(w[1]);}).join(", "):"none in daylight";
+      html+='<p class="gen-verdict '+day.verdict+'">'+day.date+": "+verdictText[day.verdict]+"</p>";
+      html+="<p>Wadeable daylight window, after the "+d.buffer_hours+"-hour settling buffer: <b>"+wins+"</b> Central. Downstream drain-down runs longer; see the pattern notes.</p>";
+      html+='<div class="hourstrip">';
+      day.hours.forEach(function(x){
+        var label=x.status==="gen"?String(x.units):"";
+        html+='<div class="'+x.status+'" title="'+fmtHour(x.hour)+": "+x.status+(x.units!==null?", units "+x.units+" ("+x.mw+" MW)":"")+'">'+label+"</div>";});
+      html+='</div><div class="hourlabels">';
+      for(var h=0;h<24;h++)html+="<span>"+(h%3===0?fmtHour(h).replace(" ",""):"")+"</span>";
+      html+="</div>";
+    });
+    html+='<p class="sub">Green: wadeable. Orange: settling, within '+d.buffer_hours+' hours after generation stops. Red: generating, number is units. Gray: not published. Snapshot generated '+d.generated_utc+' UTC from the Corps preschedule; the preschedule page cannot be pulled live by a static site, so confirm at the source link before wading.</p>';
+    el.innerHTML=html;
+  }).catch(function(){
+    document.getElementById("gen-live").innerHTML='<p>Schedule snapshot failed to load. Check the <a href="https://www.lrn-wc.usace.army.mil/preschedule.shtml">Corps preschedule</a> or call 1-800-238-2264, code 37.</p>';});
+  fetch("https://waterservices.usgs.gov/nwis/iv/?format=json&sites=03424860&parameterCd=00060,00065&siteStatus=all")
+    .then(function(r){return r.json();}).then(function(d){
+      var series=d.value.timeSeries; var parts=[];
+      series.forEach(function(s){
+        var v=s.values[0].value; if(!v.length)return;
+        var last=v[v.length-1];
+        var name=s.variable.variableName.indexOf("Discharge")>=0?"discharge":"gage height";
+        var unit=name==="discharge"?"cfs":"ft";
+        parts.push("<div><b>"+Number(last.value).toLocaleString()+" "+unit+"</b><span>"+name+", "+new Date(last.dateTime).toLocaleString()+"</span></div>");
+      });
+      document.getElementById("gauge-live").innerHTML='<div class="gen-meta">'+parts.join("")+"</div>";
+    }).catch(function(){
+      document.getElementById("gauge-live").innerHTML="<p>Live gauge pull unavailable. Check USGS 03424860 before wading.</p>";});
+})();
+</script>
+</body>
+</html>
