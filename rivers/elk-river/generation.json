@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T07:15+00:00",
+ "generated_utc": "2026-12-29T17:19+00:00",
  "dam": "Tims Ford Dam",
  "code": "TMFT1",
  "timezone": "Central",
@@ -14,26 +14,26 @@
  },
  "latest": {
   "day": "12/29/2026",
-  "time": "1 AM CST",
-  "cfs": "234",
-  "reservoir_ft": "874.19",
-  "tailwater_ft": "743.72"
+  "time": "11 AM CST",
+  "cfs": "235",
+  "reservoir_ft": "874.23",
+  "tailwater_ft": "743.74"
  },
  "forecast": [
   {
    "day": "12/29/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "165"
+   "avg_inflow_cfs": "595"
   },
   {
    "day": "12/30/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "120"
+   "avg_inflow_cfs": "263"
   },
   {
    "day": "12/31/2026",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "100"
+   "avg_inflow_cfs": "168"
   }
  ],
  "notice": "Tims Ford will be sluicing 240 cfs until further notice.",
