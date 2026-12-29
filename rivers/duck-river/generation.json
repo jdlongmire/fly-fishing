@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T22:34+00:00",
+ "generated_utc": "2026-12-29T07:15+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -14,24 +14,24 @@
  },
  "latest": {
   "day": "12/28/2026",
-  "time": "3 PM CST",
+  "time": "Midnight CST",
   "cfs": "65",
   "reservoir_ft": "865.08",
   "tailwater_ft": "789.30"
  },
  "forecast": [
   {
-   "day": "12/28/2026",
-   "avg_outflow_cfs": "73",
-   "avg_inflow_cfs": "53"
+   "day": "12/29/2026",
+   "avg_outflow_cfs": "70",
+   "avg_inflow_cfs": "61"
   },
   {
-   "day": "12/29/2026",
+   "day": "12/30/2026",
    "avg_outflow_cfs": "70",
    "avg_inflow_cfs": "59"
   },
   {
-   "day": "12/30/2026",
+   "day": "12/31/2026",
    "avg_outflow_cfs": "70",
    "avg_inflow_cfs": "50"
   }
@@ -39,139 +39,6 @@
  "notice": "Normandy will be releasing approximately 65 cfs until further notice.",
  "releases_raw": [],
  "days": [
-  {
-   "date": "2026-12-28",
-   "hours": [
-    {
-     "hour": 0,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 1,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 2,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 3,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 4,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 5,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 6,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 7,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 8,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 9,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 10,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 11,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 12,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 13,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 14,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 15,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 16,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 17,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 18,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 19,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 20,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 21,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 22,
-     "generators": null,
-     "status": "wade"
-    },
-    {
-     "hour": 23,
-     "generators": null,
-     "status": "wade"
-    }
-   ],
-   "windows": [
-    [
-     7,
-     18
-    ]
-   ],
-   "verdict": "good",
-   "basis": "forecast average outflow, no hourly unit schedule published"
-  },
   {
    "date": "2026-12-29",
    "hours": [
@@ -307,6 +174,139 @@
   },
   {
    "date": "2026-12-30",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": null,
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": null,
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good",
+   "basis": "forecast average outflow, no hourly unit schedule published"
+  },
+  {
+   "date": "2026-12-31",
    "hours": [
     {
      "hour": 0,
