@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T17:19+00:00",
+ "generated_utc": "2026-12-29T23:43+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -14,9 +14,9 @@
  },
  "latest": {
   "day": "12/29/2026",
-  "time": "10 AM CST",
+  "time": "4 PM CST",
   "cfs": "65",
-  "reservoir_ft": "865.09",
+  "reservoir_ft": "865.08",
   "tailwater_ft": "789.31"
  },
  "forecast": [
