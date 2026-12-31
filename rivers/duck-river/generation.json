@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T06:38+00:00",
+ "generated_utc": "2026-12-31T14:14+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -13,22 +13,22 @@
   "good_window_hours": 4
  },
  "latest": {
-  "day": "12/29/2026",
-  "time": "11 PM CST",
+  "day": "12/31/2026",
+  "time": "7 AM CST",
   "cfs": "65",
-  "reservoir_ft": "865.08",
+  "reservoir_ft": "865.09",
   "tailwater_ft": "789.31"
  },
  "forecast": [
   {
    "day": "01/01/2027",
-   "avg_outflow_cfs": "77",
-   "avg_inflow_cfs": "55"
+   "avg_outflow_cfs": "70",
+   "avg_inflow_cfs": "54"
   },
   {
-   "day": "12/30/2026",
-   "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "59"
+   "day": "01/02/2027",
+   "avg_outflow_cfs": "76",
+   "avg_inflow_cfs": "61"
   },
   {
    "day": "12/31/2026",
@@ -173,7 +173,7 @@
    "basis": "forecast average outflow, no hourly unit schedule published"
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-02",
    "hours": [
     {
      "hour": 0,
