@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T14:14+00:00",
+ "generated_utc": "2026-12-31T17:16+00:00",
  "dam": "Tims Ford Dam",
  "code": "TMFT1",
  "timezone": "Central",
@@ -14,21 +14,21 @@
  },
  "latest": {
   "day": "12/31/2026",
-  "time": "8 AM CST",
+  "time": "11 AM CST",
   "cfs": "235",
-  "reservoir_ft": "874.32",
-  "tailwater_ft": "743.69"
+  "reservoir_ft": "874.31",
+  "tailwater_ft": "743.72"
  },
  "forecast": [
   {
    "day": "01/01/2027",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "320"
+   "avg_inflow_cfs": "312"
   },
   {
    "day": "01/02/2027",
    "avg_outflow_cfs": "240",
-   "avg_inflow_cfs": "318"
+   "avg_inflow_cfs": "320"
   },
   {
    "day": "12/31/2026",
