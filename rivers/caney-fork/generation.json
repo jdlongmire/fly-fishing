@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T07:01+00:00",
+ "generated_utc": "2027-01-01T17:30+00:00",
  "dam": "Center Hill Dam",
  "source": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
  "source_name": "United States Army Corps of Engineers Nashville District preschedule",
@@ -176,151 +176,156 @@
    "hours": [
     {
      "hour": 0,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 1,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 2,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 3,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 4,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 5,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 6,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 7,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 8,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 9,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 10,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 11,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 12,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 13,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 14,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 15,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 16,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 17,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 18,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 19,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 20,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "settling"
     },
     {
      "hour": 21,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 22,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 23,
-     "units": null,
-     "mw": null,
-     "status": "unknown"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     }
    ],
-   "windows": [],
-   "verdict": "partial"
+   "windows": [
+    [
+     13,
+     17
+    ]
+   ],
+   "verdict": "good"
   }
  ]
 }

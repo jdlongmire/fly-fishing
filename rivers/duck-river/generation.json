@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T07:01+00:00",
+ "generated_utc": "2027-01-01T17:30+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -23,17 +23,17 @@
   {
    "day": "01/01/2027",
    "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "51"
+   "avg_inflow_cfs": "50"
   },
   {
    "day": "01/02/2027",
    "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "58"
+   "avg_inflow_cfs": "52"
   },
   {
    "day": "01/03/2027",
    "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "42"
+   "avg_inflow_cfs": "40"
   }
  ],
  "notice": "Normandy will be releasing approximately 65 cfs until further notice.",
