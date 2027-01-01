@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T23:39+00:00",
+ "generated_utc": "2027-01-01T01:15+00:00",
  "dam": "Tims Ford Dam",
  "code": "TMFT1",
  "timezone": "Central",
@@ -14,10 +14,10 @@
  },
  "latest": {
   "day": "12/31/2026",
-  "time": "5 PM CST",
+  "time": "7 PM CST",
   "cfs": "235",
   "reservoir_ft": "874.32",
-  "tailwater_ft": "743.69"
+  "tailwater_ft": "743.68"
  },
  "forecast": [
   {
