@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T17:30+00:00",
+ "generated_utc": "2027-01-01T23:46+00:00",
  "dam": "Center Hill Dam",
  "source": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
  "source_name": "United States Army Corps of Engineers Nashville District preschedule",
@@ -212,21 +212,21 @@
     },
     {
      "hour": 6,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 7,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 8,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
+     "units": 0,
+     "mw": 0.0,
+     "status": "wade"
     },
     {
      "hour": 9,
@@ -236,9 +236,9 @@
     },
     {
      "hour": 10,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 11,
@@ -256,7 +256,7 @@
      "hour": 13,
      "units": 0,
      "mw": 0.0,
-     "status": "wade"
+     "status": "settling"
     },
     {
      "hour": 14,
@@ -272,9 +272,9 @@
     },
     {
      "hour": 16,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 17,
@@ -284,9 +284,9 @@
     },
     {
      "hour": 18,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
+     "units": 1,
+     "mw": 45.0,
+     "status": "gen"
     },
     {
      "hour": 19,
@@ -304,7 +304,7 @@
      "hour": 21,
      "units": 0,
      "mw": 0.0,
-     "status": "wade"
+     "status": "settling"
     },
     {
      "hour": 22,
@@ -321,11 +321,15 @@
    ],
    "windows": [
     [
-     13,
-     17
+     7,
+     9
+    ],
+    [
+     14,
+     16
     ]
    ],
-   "verdict": "good"
+   "verdict": "short"
   }
  ]
 }

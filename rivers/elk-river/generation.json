@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T17:30+00:00",
+ "generated_utc": "2027-01-01T23:45+00:00",
  "dam": "Tims Ford Dam",
  "code": "TMFT1",
  "timezone": "Central",
@@ -42,11 +42,148 @@
    "Day": "01/01/2027",
    "Time": "Midnight - Midnight CST",
    "Generators": "0"
+  },
+  {
+   "Day": "01/02/2027",
+   "Time": "Midnight - Midnight CST",
+   "Generators": "0"
   }
  ],
  "days": [
   {
    "date": "2027-01-01",
+   "hours": [
+    {
+     "hour": 0,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 1,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 2,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 3,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 4,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 5,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 6,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 7,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 8,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 9,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 10,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 11,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 12,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 13,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 14,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 15,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 16,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 17,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 18,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 19,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 20,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 21,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 22,
+     "generators": "0",
+     "status": "wade"
+    },
+    {
+     "hour": 23,
+     "generators": "0",
+     "status": "wade"
+    }
+   ],
+   "windows": [
+    [
+     7,
+     18
+    ]
+   ],
+   "verdict": "good"
+  },
+  {
+   "date": "2027-01-02",
    "hours": [
     {
      "hour": 0,
