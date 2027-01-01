@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T01:15+00:00",
+ "generated_utc": "2027-01-01T07:01+00:00",
  "dam": "Normandy Dam",
  "code": "NRMT1",
  "timezone": "Central",
@@ -14,9 +14,9 @@
  },
  "latest": {
   "day": "12/31/2026",
-  "time": "6 PM CST",
+  "time": "9 PM CST",
   "cfs": "65",
-  "reservoir_ft": "865.08",
+  "reservoir_ft": "865.09",
   "tailwater_ft": "789.31"
  },
  "forecast": [
@@ -28,12 +28,12 @@
   {
    "day": "01/02/2027",
    "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "61"
+   "avg_inflow_cfs": "58"
   },
   {
-   "day": "12/31/2026",
+   "day": "01/03/2027",
    "avg_outflow_cfs": "70",
-   "avg_inflow_cfs": "50"
+   "avg_inflow_cfs": "42"
   }
  ],
  "notice": "Normandy will be releasing approximately 65 cfs until further notice.",
@@ -306,7 +306,7 @@
    "basis": "forecast average outflow, no hourly unit schedule published"
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-03",
    "hours": [
     {
      "hour": 0,
