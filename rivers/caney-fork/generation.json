@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T23:46+00:00",
+ "generated_utc": "2027-01-02T06:32+00:00",
  "dam": "Center Hill Dam",
  "source": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
  "source_name": "United States Army Corps of Engineers Nashville District preschedule",
@@ -15,162 +15,6 @@
   "mw_to_units": "0 MW off; 45 to 55 MW one unit; above that two or more units"
  },
  "days": [
-  {
-   "date": "2027-01-01",
-   "hours": [
-    {
-     "hour": 0,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 1,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 2,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 3,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 4,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 5,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 6,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 7,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 8,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 9,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 10,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 11,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 12,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 13,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 14,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 15,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 16,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 17,
-     "units": 1,
-     "mw": 45.0,
-     "status": "gen"
-    },
-    {
-     "hour": 18,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 19,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 20,
-     "units": 0,
-     "mw": 0.0,
-     "status": "settling"
-    },
-    {
-     "hour": 21,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 22,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    },
-    {
-     "hour": 23,
-     "units": 0,
-     "mw": 0.0,
-     "status": "wade"
-    }
-   ],
-   "windows": [
-    [
-     13,
-     17
-    ]
-   ],
-   "verdict": "good"
-  },
   {
    "date": "2027-01-02",
    "hours": [
@@ -330,6 +174,157 @@
     ]
    ],
    "verdict": "short"
+  },
+  {
+   "date": "2027-01-03",
+   "hours": [
+    {
+     "hour": 0,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 1,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 2,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 3,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 4,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 5,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 6,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 7,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 8,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 9,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 10,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 11,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 12,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 13,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 14,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 15,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 16,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 17,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 18,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 19,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 20,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 21,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 22,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    },
+    {
+     "hour": 23,
+     "units": null,
+     "mw": null,
+     "status": "unknown"
+    }
+   ],
+   "windows": [],
+   "verdict": "partial"
   }
  ]
 }
